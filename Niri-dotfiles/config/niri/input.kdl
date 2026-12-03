@@ -1,0 +1,21 @@
+input {
+    focus-follows-mouse max-scroll-amount="0%"
+
+    keyboard {
+        xkb {
+            layout "us,ua"
+            options "grp:lwin_toggle"
+        }
+    }
+
+    touchpad {
+        tap
+        natural-scroll
+    }
+
+    mouse {
+        accel-speed 0
+        accel-profile "flat"
+    }
+}
+
