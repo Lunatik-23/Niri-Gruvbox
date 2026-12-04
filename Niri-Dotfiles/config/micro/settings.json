@@ -1,0 +1,10 @@
+{
+    "colorscheme": "gruvbox-tc",
+    "lsp.server": "c=clangd",
+    "lsp.formatOnSave": true,
+    "lsp.tabcompletion": true,
+    "lsp.autocompleteDetails": true,
+    "tabsize": 4,
+    "tabstospaces": true,
+    "autosu": true
+}
