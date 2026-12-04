@@ -1,6 +1,0 @@
-include "binds.kdl"
-include "window_rules.kdl"
-include "animations.kdl"
-include "autostart.kdl"
-include "layout.kdl"
-include "input.kdl"
